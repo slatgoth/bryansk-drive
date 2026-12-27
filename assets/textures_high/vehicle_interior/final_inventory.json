@@ -1,0 +1,170 @@
+[
+  {
+    "output": "fabric_color.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 6258490,
+    "output_sha256": "af464dd54c85558f0e20f1b85665c691d3a829bfbb10be009b093654400b2697",
+    "source": "https://ambientcg.com/get?file=Fabric063_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  },
+  {
+    "output": "fabric_normalgl.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 8339758,
+    "output_sha256": "dd866ffa46896d6c90aa67c052416aa6e16f3d4ff6c36a6510e7ac645b8db692",
+    "source": "https://ambientcg.com/get?file=Fabric063_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native-color-derived estimate (not measured)",
+    "source_sha256": null,
+    "native_color_sha256": "af464dd54c85558f0e20f1b85665c691d3a829bfbb10be009b093654400b2697"
+  },
+  {
+    "output": "fabric_roughness.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 1760639,
+    "output_sha256": "bf6023ca3f889d24167761d78ca82bb07b30a5ccb3c0629d32f194b330960cfb",
+    "source": "https://ambientcg.com/get?file=Fabric063_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  },
+  {
+    "output": "headliner_color.jpg",
+    "dimensions": [
+      2896,
+      4096
+    ],
+    "output_bytes": 3939503,
+    "output_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6",
+    "source": "https://ambientcg.com/get?file=Fabric001_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": "eac087e9679b96044524a443062030db80e47733a74d7dab933886ada881f0f8",
+    "native_color_sha256": null
+  },
+  {
+    "output": "headliner_normalgl.jpg",
+    "dimensions": [
+      2896,
+      4096
+    ],
+    "output_bytes": 5352942,
+    "output_sha256": "6fd07e868b3b6ac429a390de6eb69dacb1ec45d1b11c29bdf9f8f793f3fcc0ab",
+    "source": "https://ambientcg.com/get?file=Fabric001_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native-color-derived estimate (not measured)",
+    "source_sha256": null,
+    "native_color_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6"
+  },
+  {
+    "output": "headliner_roughness.jpg",
+    "dimensions": [
+      2896,
+      4096
+    ],
+    "output_bytes": 489225,
+    "output_sha256": "2ec28f7037cb1233f422b73941bd4239d479d502212a9683682d37fa747f67d4",
+    "source": "https://ambientcg.com/get?file=Fabric001_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native-color-derived estimate (not measured)",
+    "source_sha256": null,
+    "native_color_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6"
+  },
+  {
+    "output": "leather_color.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 2334301,
+    "output_sha256": "de96a56aab89175ac615e9baea682c2bb090135e8d7b9a354c30e22e0c604545",
+    "source": "https://ambientcg.com/get?file=Leather026_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  },
+  {
+    "output": "leather_normalgl.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 6232947,
+    "output_sha256": "e01231490e003f135495ef038f14f08e441004c4177b2da46b9601cd6af037cc",
+    "source": "https://ambientcg.com/get?file=Leather026_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native-color-derived estimate (not measured)",
+    "source_sha256": null,
+    "native_color_sha256": "de96a56aab89175ac615e9baea682c2bb090135e8d7b9a354c30e22e0c604545"
+  },
+  {
+    "output": "leather_roughness.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 1296130,
+    "output_sha256": "1729ac64d3058b2324b13d790a6824dc150ba51ae163be95ee732b11fc921764",
+    "source": "https://ambientcg.com/get?file=Leather026_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  },
+  {
+    "output": "plastic_color.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 2673677,
+    "output_sha256": "7d7cd85fee2f6bec937cec9d14d32eaa2b0a6465ccd230ce00d8eb6deeaf77a7",
+    "source": "https://ambientcg.com/get?file=Plastic012B_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  },
+  {
+    "output": "plastic_normalgl.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 5665842,
+    "output_sha256": "e5d95dc4ef5a0c248e728bc53c139662cc703944cc89d0a6a75986a11a37b9d2",
+    "source": "https://ambientcg.com/get?file=Plastic012B_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native-color-derived estimate (not measured)",
+    "source_sha256": null,
+    "native_color_sha256": "7d7cd85fee2f6bec937cec9d14d32eaa2b0a6465ccd230ce00d8eb6deeaf77a7"
+  },
+  {
+    "output": "plastic_roughness.jpg",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 2122239,
+    "output_sha256": "ba23605ee0e3fa73ac762f1233005287ac7069dfc59b16db3d46f41139867def",
+    "source": "https://ambientcg.com/get?file=Plastic012B_4K-JPG.zip",
+    "license": "CC0",
+    "status": "native 4K source map (calibrated or re-encoded)",
+    "source_sha256": null,
+    "native_color_sha256": null
+  }
+]

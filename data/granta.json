@@ -1,0 +1,165 @@
+{
+  "name": "Granta 1.6 90 л.с. — 5МТ",
+  "description": "Учебная Granta 1.6 90 л.с. 5МТ. Заводские пик 143 Н·м при 3800 и 66 кВт при 5000; остальная кривая, сцепление, инерция и шины — расчётное приближение.",
+  "mass": 1120.0,
+  "wheelbase": 2.476,
+  "front_track": 1.43,
+  "rear_track": 1.414,
+  "length": 4.268,
+  "width": 1.7,
+  "wheel_radius": 0.289,
+  "gear_ratios": [
+    -3.53,
+    0.0,
+    3.636,
+    1.95,
+    1.357,
+    0.941,
+    0.784
+  ],
+  "final_drive": 3.9,
+  "engine_peak_nm": 143.0,
+  "idle_rpm": 850.0,
+  "redline_rpm": 6200.0,
+  "clutch_capacity_nm": 210.0,
+  "bite_start": 0.82,
+  "bite_end": 0.13,
+  "spring_rate": 31500.0,
+  "damper": 4100.0,
+  "tire_mu": 0.95,
+  "engine_capacity_cc": 1596,
+  "rated_power_kw": 66.0,
+  "rated_power_rpm": 5000.0,
+  "peak_torque_rpm": 3800.0,
+  "engine_inertia_kgm2": 0.27,
+  "drivetrain_efficiency": 0.88,
+  "rolling_resistance": 0.012,
+  "aerodynamic_drag": 0.41,
+  "torque_curve_nm": [
+    [
+      0,
+      0
+    ],
+    [
+      400,
+      30
+    ],
+    [
+      650,
+      62
+    ],
+    [
+      850,
+      82
+    ],
+    [
+      1200,
+      103
+    ],
+    [
+      1600,
+      116
+    ],
+    [
+      2000,
+      128
+    ],
+    [
+      2500,
+      137
+    ],
+    [
+      3000,
+      141
+    ],
+    [
+      3800,
+      143
+    ],
+    [
+      4500,
+      136
+    ],
+    [
+      5000,
+      126.05
+    ],
+    [
+      5500,
+      109
+    ],
+    [
+      6000,
+      86
+    ],
+    [
+      6200,
+      62
+    ],
+    [
+      6800,
+      22
+    ],
+    [
+      7300,
+      0
+    ]
+  ],
+  "idle_governor_limit_nm": 64.0,
+  "idle_response_seconds": 0.16,
+  "throttle_response_seconds": 0.09,
+  "stall_rpm": 450.0,
+  "brake_front_force_n": 5800.0,
+  "brake_rear_force_n": 3400.0,
+  "parking_brake_force_n": 3000.0,
+  "clutch_thermal_mass_j_per_c": 10000.0,
+  "engine_model": "VAZ-11182 (training Granta 90 hp, estimated drivetrain)",
+  "wheel_inertia_kgm2": 1.15,
+  "output_inertia_kgm2": 0.36,
+  "shaft_stiffness_nm_rad": 9200.0,
+  "shaft_damping_nm_s_rad": 26.0,
+  "shaft_backlash_rad": 0.012,
+  "shift_delay_s": 0.18,
+  "tire_B": 11.0,
+  "tire_C": 1.65,
+  "tire_E": 0.45,
+  "oil_viscous_cold": 0.1,
+  "oil_viscous_warm": 0.035,
+  "differential_mode": "open",
+  "lsd_capacity_nm": 55.0,
+  "drivetrain_substeps": 8,
+  "solver_iterations": 8,
+  "height": 1.5,
+  "vehicle_model": "LADA Granta учебная, седан 11182 90 л.с. 5МТ",
+  "spec_curb_mass_with_driver_range_kg": [
+    1075,
+    1160
+  ],
+  "factory_accel_0_100_s": 11.2,
+  "factory_top_speed_kmh": 179,
+  "front_weight_fraction": 0.59,
+  "front_spring_rate": 37170.0,
+  "rear_spring_rate": 25830.0,
+  "front_damper": 4800.0,
+  "rear_damper": 3400.0,
+  "tire_size": "175/65 R14 82H",
+  "tire_width_m": 0.175,
+  "tire_nominal_radius_m": 0.29155,
+  "tire_pressure_bar": 2.0,
+  "ground_clearance_loaded_m": 0.16,
+  "ground_clearance_curb_m": 0.18,
+  "tire_lateral_peak_deg": 9.0,
+  "tire_lateral_slide_fraction": 0.74,
+  "tire_combined_slide_fraction": 0.78,
+  "keyboard_gas_initial_rate": 0.45,
+  "keyboard_gas_full_rate": 1.85,
+  "keyboard_gas_ramp_begin_s": 0.16,
+  "keyboard_gas_ramp_end_s": 0.66,
+  "keyboard_gentle_cap": 0.28,
+  "keyboard_gentle_rate": 0.52,
+  "keyboard_gas_release_rate": 3.6,
+  "driver_request_linear_weight": 0.62,
+  "driver_request_exponent": 1.8,
+  "throttle_apply_seconds": 0.11,
+  "throttle_release_seconds": 0.065
+}

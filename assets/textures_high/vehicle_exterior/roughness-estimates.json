@@ -1,0 +1,23 @@
+{
+  "Plastic012A_MatteRoughness_RC5.png": {
+    "source": "Plastic012A_1K-JPG_Color.jpg",
+    "source_sha256": "fa98c4b805af9aa61756b1de98a1ebeadfc699f86a58857938d9867e06075f55",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.59,
+    "sha256": "d1e9e6071c1aad7900e9990b7a9e249818915dde505b5097f3295926bf409fc9"
+  },
+  "Rubber001_MatteRoughness_RC5.png": {
+    "source": "Rubber001_1K-JPG_Color.jpg",
+    "source_sha256": "fe3f625392f054d1aa85a12ad7f0d9ccc73056ebde59d741b8a7faabd1d14f84",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.78,
+    "sha256": "949dd0880ec220a09351d84e9c00ce5134a7ba152b0db2dda56734f7832a054c"
+  },
+  "Plastic006_1K-JPG_Roughness.jpg": {
+    "source": "Plastic006_1K-JPG_Color.jpg",
+    "source_sha256": "9bf756ff011cb2c842cfbf4e158bdcd31b3e482e20828944b29143b5f0ce48ff",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.823,
+    "sha256": "6ec76827ac25c132cec76e28d71ce1a2f03036ca8fa8b4bdc2fc87e05fb9a8e3"
+  }
+}

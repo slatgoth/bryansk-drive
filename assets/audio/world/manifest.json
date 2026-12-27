@@ -1,0 +1,36 @@
+[
+  {
+    "source": "tests/audio/source/523374_field_source.mp3",
+    "output": "field_day_loop.wav",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "nickmaysoundmusic",
+    "freesound_id": "523374",
+    "page": "https://freesound.org/people/nickmaysoundmusic/sounds/523374/",
+    "preview": "https://cdn.freesound.org/previews/523/523374_1287465-hq.mp3",
+    "source_sha256": "21aa35a198bb4786d6d7591d065655b9f63e098010c4f38e565b142f20d7bb2c",
+    "output_sha256": "d5a9f49c275ce42fd02d0b49f98d26f91d1260ac2d9cab028f699783f50d0bb3",
+    "duration_seconds": 25.85,
+    "sample_rate": 22050,
+    "channels": 2,
+    "rms_dbfs": -17.58,
+    "peak_dbfs": -3.01
+  },
+  {
+    "source": "tests/audio/source/189862_traffic_source.mp3",
+    "output": "traffic_far_loop.wav",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "author": "anjuoh",
+    "freesound_id": "189862",
+    "page": "https://freesound.org/people/anjuoh/sounds/189862/",
+    "preview": "https://cdn.freesound.org/previews/189/189862_2327772-hq.mp3",
+    "source_sha256": "05235b6ea808f426a9a67ef895224564103bd6b4e5618f726e853bc018ece3bf",
+    "output_sha256": "06af05c9d256556d21673f3755a40ab46e320fdd8147f07ee676a97f1b90b635",
+    "duration_seconds": 14.181,
+    "sample_rate": 22050,
+    "channels": 2,
+    "rms_dbfs": -17.56,
+    "peak_dbfs": -3.0
+  }
+]

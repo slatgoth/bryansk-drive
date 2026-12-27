@@ -1,0 +1,10 @@
+# DriveLab RC7 road and tire audio
+
+Original procedural sound effects: no external recordings, samples, music, or third-party assets. Reproducible source: tools/generate_road_sfx.py, deterministic NumPy PRNG seed 42, offline generation. Twelve mono 24 kHz/16-bit PCM WAVs, totaling ~1.96 MB. The source noises are synthesized frequency-shaped periodic noise and modulated components, not measurements of a Lada Granta.
+
+- Four rolling and four slip loops (dry/wet/snow/ice); wet spray emphasizes high-band noise, snow crunch uses amplitude modulation, ice skid is quieter than dry squeal. Loop selection uses existing physical surface mode.
+- Wind increases smoothly with vehicle speed. Rolling is gated by loaded wheels; slipping is gated by actual skid intensity, contact and wheel speed. ABS pulses respond to actual ABS-active telemetry. Pitch, gain, and loop start/stop evolve continuously.
+- Cabin view reduces road sound gain and wind; exterior view opens it up. This is a relative gain approximation, not measured cabin acoustic transfer.
+- Suspension transient triggered by aggregated suspension loads and sudden vertical velocity change; chassis impact inferred by rapid horizontal delta velocity. Debounce 0.22/0.55 s, thresholds, reset handling and teleport detection avoid repeated/false impacts. This is not a collider-resolved impact classification, and minor scrapes may be silent.
+- RoadAudio does not modify inputs, forces, contact reporting, or traction. Node setup(car) once, update(dt) at end of physics telemetry tick, reset() when respawn/teleport, status() read-only dictionary of calculated gain/trigger telemetry. Output bus DriveLabRoad if present, else Master.
+- Headless regression: Godot console --headless --path . --script res://scripts/road_audio_check.gd. Verifies imported loops, stopped silence, exterior attenuation change, wet surface change, skid/ABS playback, impact+bump debounce, teleport and reset. PASS without runtime errors, no audio-driver leaks after mixer drain. Not a subjective listening test or comparison to real Granta recordings.

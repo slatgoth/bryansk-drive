@@ -1,0 +1,287 @@
+[
+  {
+    "file": "Metal050A_1K-JPG_Color.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 6369723,
+    "sha256": "890f5d68324127f005e84363e4af1f72cafbcd61857f2b568a20b47cf291919f",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "member": "Metal050A_4K-JPG_Color.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Metal050A_1K-JPG_Metalness.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 88076,
+    "sha256": "902bbea9c3b1444bd9cc5fb4ebf9f58cbd8eb19e336ffe4f53c2d85f5ca52de3",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "member": "Metal050A_4K-JPG_Metalness.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Metal050A_1K-JPG_NormalGL.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 4950874,
+    "sha256": "a7652069c88642b2fdfffa25e4577bae5531b5bfe8f480b23d8214c042d1a139",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "member": "Metal050A_4K-JPG_NormalGL.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Metal050A_1K-JPG_Roughness.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 5213197,
+    "sha256": "fb7d4d762273ba459cfe4c351d55a042c226aee35c695f9ed64e2dc1fb95ca2f",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "member": "Metal050A_4K-JPG_Roughness.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Metal050A_CoatedWheelRoughness_RC5.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 5342490,
+    "sha256": "476e514a454091ea08ded58cadf27b9c6d14e833dddd1457b31db3337417a965",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "derivation": "native 4K roughness remap by tools/generate_exterior_4k.py",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Metal050A_SatinRoughness_RC5.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 6202767,
+    "sha256": "85a662a6b17c6fde7e0ea878682983e3d6e9bd3cd9e44484ea7974557d527d9c",
+    "source": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "derivation": "native 4K roughness remap by tools/generate_exterior_4k.py",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Optic_Color.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 436699,
+    "sha256": "990f47b27a7cf92737c40c1f787cb92f54f7bc25288b28602163e49fd5a12798",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "Optic_NormalGL.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 2215726,
+    "sha256": "bac3594ab739524ee0a9a0f757abd194155552f15907d3044d25360682b8e942",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "Optic_Roughness.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 494002,
+    "sha256": "77ded4328b54b52c87f076b014d8e04c236e869333739c6c9942a3edcb4fadc5",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "PaintFlake_Color.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 7533223,
+    "sha256": "52e0e28f66d9f3668d4c99e01f00c118b29b44bedf54d1c9390ee68f94b33471",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "PaintFlake_NormalGL.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 30678823,
+    "sha256": "b3e8a5e1fa5d29f6a6f015c50c234abeedb409396f91f8ac3440c70d887167fe",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "PaintFlake_Roughness_RC5.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 7033010,
+    "sha256": "bfb3587a7ce1c64f8d0c3948304ee682662301750e399abb621050c6d6e80a6a",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "Plastic006_1K-JPG_Color.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 7279609,
+    "sha256": "9bf756ff011cb2c842cfbf4e158bdcd31b3e482e20828944b29143b5f0ce48ff",
+    "source": "https://ambientcg.com/get?file=Plastic006_4K-JPG.zip",
+    "member": "Plastic006_4K-JPG_Color.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Plastic006_1K-JPG_NormalGL.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 5452337,
+    "sha256": "39fcaf05c106b12a284dce8db1e21a4d4591dcfb8c3e74f456ed819fedf65285",
+    "source": "https://ambientcg.com/get?file=Plastic006_4K-JPG.zip",
+    "member": "Plastic006_4K-JPG_NormalDX.jpg",
+    "source_sha256": "35385bfef0cdfb3a70cb91117358bf62d0481e03f7ab5972e6565ecd6cfe19ff",
+    "derivation": "Native 4K NormalDX converted to NormalGL by green channel inversion only; JPEG quality 95, no resize",
+    "license": "CC0 1.0; derived from original source https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Plastic006_1K-JPG_Roughness.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 1200087,
+    "sha256": "6ec76827ac25c132cec76e28d71ce1a2f03036ca8fa8b4bdc2fc87e05fb9a8e3",
+    "source": "Plastic006_1K-JPG_Color.jpg",
+    "source_sha256": "9bf756ff011cb2c842cfbf4e158bdcd31b3e482e20828944b29143b5f0ce48ff",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.823,
+    "license": "CC0 1.0; derived from original source https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Plastic012A_1K-JPG_Color.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 7336004,
+    "sha256": "fa98c4b805af9aa61756b1de98a1ebeadfc699f86a58857938d9867e06075f55",
+    "source": "https://ambientcg.com/get?file=Plastic012A_4K-JPG.zip",
+    "member": "Plastic012A_4K-JPG_Color.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Plastic012A_MatteRoughness_RC5.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 3114798,
+    "sha256": "d1e9e6071c1aad7900e9990b7a9e249818915dde505b5097f3295926bf409fc9",
+    "source": "Plastic012A_1K-JPG_Color.jpg",
+    "source_sha256": "fa98c4b805af9aa61756b1de98a1ebeadfc699f86a58857938d9867e06075f55",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.59,
+    "license": "CC0 1.0; derived from original source https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Rubber001_1K-JPG_Color.jpg",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 16352314,
+    "sha256": "fe3f625392f054d1aa85a12ad7f0d9ccc73056ebde59d741b8a7faabd1d14f84",
+    "source": "https://ambientcg.com/get?file=Rubber001_4K-JPG.zip",
+    "member": "Rubber001_4K-JPG_Color.jpg",
+    "license": "CC0 1.0; https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "Rubber001_MatteRoughness_RC5.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 6309839,
+    "sha256": "949dd0880ec220a09351d84e9c00ce5134a7ba152b0db2dda56734f7832a054c",
+    "source": "Rubber001_1K-JPG_Color.jpg",
+    "source_sha256": "fe3f625392f054d1aa85a12ad7f0d9ccc73056ebde59d741b8a7faabd1d14f84",
+    "derivation": "Estimated native 4K roughness microvariation from actual CC0 albedo, not original ambientCG roughness map; absolute mean follows RC5 calibration",
+    "target_mean": 0.78,
+    "license": "CC0 1.0; derived from original source https://docs.ambientcg.com/license/"
+  },
+  {
+    "file": "TireRoad_Color.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "P",
+    "bytes": 12848146,
+    "sha256": "ce9a0e8a89ee84c4bf90f28c01a3c9dc7e0941e156cf5134b48d0d4cb18b143f",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "TireRoad_NormalGL.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "RGB",
+    "bytes": 30646524,
+    "sha256": "656bc10ca129eb2eb3a0ba7523b202797c8a967f7f54a11ee11fd280ac34201e",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  },
+  {
+    "file": "TireRoad_Roughness.png",
+    "resolution": [
+      4096,
+      4096
+    ],
+    "mode": "L",
+    "bytes": 7611481,
+    "sha256": "28ec1b8d45409caee38b04e8b893f87b794df442b5ff460ad02d0867676f8dff",
+    "source": "Original procedural 4K; tools/generate_exterior_4k.py",
+    "license": "DriveLab original"
+  }
+]

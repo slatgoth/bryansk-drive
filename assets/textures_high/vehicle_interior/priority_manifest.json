@@ -1,0 +1,16 @@
+[
+  {
+    "asset": "Fabric001",
+    "source": "https://ambientcg.com/get?file=Fabric001_4K-JPG.zip",
+    "archive_member": "Fabric001_4K-JPG_Color.jpg",
+    "native_dimensions": [
+      2896,
+      4096
+    ],
+    "source_sha256": "eac087e9679b96044524a443062030db80e47733a74d7dab933886ada881f0f8",
+    "output": "headliner_color.jpg",
+    "output_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6",
+    "output_bytes": 3939503,
+    "transform": "Native grayscale, lower-tier matched mean and standard deviation; roughness clamped to existing matte interval; JPEG"
+  }
+]

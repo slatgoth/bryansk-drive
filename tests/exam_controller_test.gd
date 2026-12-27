@@ -1,0 +1,76 @@
+extends SceneTree
+const Exam=preload("res://scripts/exam_controller.gd")
+var failures: int=0
+func check(condition: bool, label: String) -> void:
+	if not condition:
+		failures+=1
+		push_error("EXAM FAIL: "+label)
+	else: print("EXAM PASS: "+label)
+
+func _initialize() -> void:
+	var ex=Exam.new()
+	check(ex.begin(),"default route")
+	check(ex.rules.skills.size()==15 and ex.rules.violations.has("2.14"),"sheet coverage")
+	check(ex.current_task.id=="1.4","training sequence")
+	ex.observe({"speed_kmh":0,"belt":false,"engine_running":true},0.1)
+	ex.observe({"speed_kmh":3,"belt":false,"engine_running":true},0.1)
+	ex.observe({"speed_kmh":8,"belt":false,"engine_running":true},0.1)
+	check(ex.points==4 and ex.journal.size()==1,"belt one episode")
+	ex.observe({"speed_kmh":10,"belt":true,"engine_running":true},0.1)
+	ex.observe({"speed_kmh":10,"belt":true,"engine_running":false},0.1)
+	ex.observe({"speed_kmh":10,"belt":true,"engine_running":false},0.1)
+	check(ex.points==5 and ex.journal.size()==2,"stall transition dedup")
+	ex.violation("5.1","mark:1",{"confirmed":true})
+	check(ex.status=="failed" and ex.points==7,"seven point threshold")
+	ex.begin(["1.1"])
+	var wrong: Dictionary={"confirmed":true,"reverse_engagements":3,"body_inside":true,"stopped":true,"boundary_violation":false}
+	var r: Dictionary=ex.maneuver_result("1.1",wrong)
+	check(r.accepted and r.retry and ex.points==3 and ex.current_task.attempt==2,"failed attempt allows repeat")
+	wrong.reverse_engagements=2
+	r=ex.maneuver_result("1.1",wrong)
+	check(r.success and ex.status=="training_complete" and ex.points==3,"repeat successful; no inflated official pass")
+	ex.begin(["1.2"])
+	var parallel: Dictionary={"confirmed":true,"reverse_engagements":2,"body_inside":true,"stopped":true,"boundary_violation":false,"right_boundary_contacts":1}
+	check(bool(ex.maneuver_result("1.2",parallel).success),"parallel one right contact allowed")
+	ex.begin(["1.2"])
+	parallel.right_boundary_contacts=2
+	check(not bool(ex.maneuver_result("1.2",parallel).success),"parallel two contacts error")
+	ex.begin(["1.3"])
+	check(not ex.maneuver_result("1.3",{"confirmed":true}).accepted,"missing evidence cannot pass")
+	check(ex.maneuver_result("1.3",{"confirmed":true,"reverse_engagements":2,"wheel_left_road":false,"opposite_direction":true}).success,"limited turn")
+	ex.begin(["1.4"])
+	var hill={"confirmed":true,"all_wheels_on_slope":true,"stopped":true,"brake_secured":true,"braked_after_start":false,"intervention":false,"continued_forward":true}
+	check(ex.maneuver_result("1.4",hill).success,"hill foot brake or handbrake")
+	ex.begin(["1.4"])
+	hill.braked_after_start=true
+	hill.uncontrolled_rollback=true
+	check(not ex.maneuver_result("1.4",hill).success and ex.points==3,"hill criteria not double-counted")
+	ex.begin(["1.4"])
+	ex.observe({"speed_kmh":20.1,"speed_limit_kmh":20},0.1)
+	check(ex.status=="failed" and ex.journal[0].code=="2.13","20 km/h no +20 threshold")
+	ex.begin(["1.4"])
+	ex.observe({"speed_kmh":0,"signal_required":-1,"signal_episode":"s1","signal_phase":"start","indicator":0},0.1)
+	ex.observe({"speed_kmh":2,"signal_required":-1,"signal_episode":"s1","signal_phase":"during","indicator":0},0.1)
+	ex.observe({"speed_kmh":2,"signal_required":-1,"signal_episode":"s1","signal_phase":"end","indicator":0},0.1)
+	check(ex.points==3 and ex.journal[0].code=="4.2","missing signal scored once")
+	ex.observe({"speed_kmh":2,"signal_required":-1,"signal_episode":"s1","signal_phase":"end","indicator":0},0.1)
+	check(ex.points==3,"end callback dedup")
+	ex.begin(["1.4"])
+	ex.observe({"speed_kmh":0,"signal_required":1,"signal_episode":"s2","signal_phase":"start","indicator":0},0.1)
+	ex.observe({"speed_kmh":2,"signal_required":1,"signal_episode":"s2","signal_phase":"during","indicator":1},0.1)
+	ex.observe({"speed_kmh":2,"signal_required":1,"signal_episode":"s2","signal_phase":"end","indicator":1},0.1)
+	check(ex.points==1 and ex.journal[0].code=="6.1.1","late signal distinguished from missing")
+	ex.begin(["1.4"])
+	ex.observe({"route_events":[{"code":"2.2","episode":"e","facts":{"confirmed":false}}]},0.1)
+	check(ex.points==0,"unconfirmed yield ignored")
+	ex.observe({"route_events":[{"code":"2.2","episode":"e","facts":{"confirmed":true,"allowed_exception":true}}]},0.1)
+	check(ex.points==0,"allowed exception ignored")
+	ex.observe({"route_events":[{"code":"2.2","episode":"e","facts":{"confirmed":true}}]},0.1)
+	check(ex.status=="failed","confirmed yield fatal")
+	ex.begin(["1.4"])
+	ex.suspend_technical()
+	ex.observe({"speed_kmh":99,"speed_limit_kmh":20},0.1)
+	ex.resume_technical()
+	check(ex.points==0 and ex.status=="running","technical suspension not scored")
+	check(not ex.begin(["1.4"],["1.4"]),"mandatory skill cannot be waived")
+	quit(1 if failures>0 else 0)

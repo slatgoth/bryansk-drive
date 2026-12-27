@@ -1,0 +1,447 @@
+{
+  "tier": "4K",
+  "maps": [
+    {
+      "file": "asphalt_02_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 5283530,
+      "sha256": "9ad0fe643b0e06820842e6cfd9ccd33f29092931707e9d41f3ef7cf9727be7f3",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "asphalt_02_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 10101437,
+      "sha256": "e18b71a1ed7224aab97bb02936f1ae22cb509941c0980fbbde3fde7fb4bd76fe",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "asphalt_02_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2685792,
+      "sha256": "9b376dd63cef34f9b841d94fb7ec0db098cab434f0e8ac6dce2b9ab4b144c776",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "bark_brown_01_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 4892710,
+      "sha256": "b77dfce9d5d6e0b29d63979c57682590e9f8c22c827ac1183ed21f32a709583e",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "bark_brown_01_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 7740637,
+      "sha256": "ea6170e3617a6f6a3f66950265c0592459482c8aa9199fc43503514ffd901b1d",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "bark_brown_01_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2414407,
+      "sha256": "72d176e50efaaa22dda364403414d91425aba659a83c4abdea7bea7407aa6076",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "brick_wall_001_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3702473,
+      "sha256": "1367d928626784f1842e344917cfe9bada29e605d949cc325e5be42b0417d155",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "brick_wall_001_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 5265619,
+      "sha256": "ebc501a74f1b45581fb276262707bcead95b1b09cecde33f4919c1c38c491068",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "brick_wall_001_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 1977836,
+      "sha256": "d1ebbb1edc0e71aecd32316c53cc26b084efa7316c067cc7021d7c050a3a1395",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3982166,
+      "sha256": "f7482ee7790953879460d0fbe645e1d6c7ac5582c9589bcbf35fe045ff678860",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 13366974,
+      "sha256": "c7478cb51e21c1586220a5d2e8260a8a877724837cedc65e2f3093b17eefccd3",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3660375,
+      "sha256": "ad025f716ac2c85ac79839c9b267dd57e8f4eefdad8fee0e2ee76a13684b3abb",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_roughness_dry.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2632692,
+      "sha256": "80b069f1435e5c82055568436de01325c7b3c1a32adbda5da20e27cacd3930a5",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_floor_01_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 5266762,
+      "sha256": "66b5f8c55db63ec85c554c21442dfcd266b581f152448dff10669b9e2227881a",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_floor_01_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 7552805,
+      "sha256": "eaf55976dacadaeb37ed8001891926e3add228cc099376472ef88807bed7661d",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_floor_01_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2218692,
+      "sha256": "ad855dbd195d5e6269289e094f277f14122e442cc4e667e9796cd30259315c01",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_floor_01_roughness_curb.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 1615721,
+      "sha256": "4fef13dfbe3516296d5fc9dfe028f4051ea62807182e091c14399b46ffb8b983",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_pavement_02_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3709017,
+      "sha256": "b77a8096e10b08ca48cec1379db82baa0a5f5eb7ba6426072b22b7fb47937b2d",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_pavement_02_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 6090496,
+      "sha256": "172101137bbd3163fb08fae8179ef09f4b06ba67f82e24e5b79e1601321b69a9",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "concrete_pavement_02_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2082506,
+      "sha256": "1482912c849b6eda69f9167fe222526df6d962a5e6bd4a9b2e389f54f77736b5",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grass_ground_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 5629313,
+      "sha256": "253c657ee6e439f7c74ecf5eabb70ce609e7a94f4c0d479857e5bded862b50d2",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grass_ground_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 10556656,
+      "sha256": "70c996d159ca5124dc424415d521728c55b6eb7df860e2fc0aa704b9d60e1d48",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grass_ground_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2655406,
+      "sha256": "6a634a8d744a510452fc2e6632ce8baf8119df28e3d6ddd9ec805c3ac9198529",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grey_plaster_albedo.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3839682,
+      "sha256": "a3080292bf38703c534ad943083e70cb7616d3ed365f175671e203b64a9f918f",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grey_plaster_normal.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 6646467,
+      "sha256": "2bb5d3be6b815262a304b3978870993d8c2468141b5dbcc60a57a396835df209",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "grey_plaster_roughness.jpg",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2157176,
+      "sha256": "2a94dacbd81c8277d7fbb9f094b58747daa70f79d906f691118fdbd1280ebd29",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    }
+  ],
+  "derived": [
+    {
+      "file": "clean_asphalt_roughness_dry.jpg",
+      "sources": [
+        "clean_asphalt_roughness.jpg"
+      ],
+      "operation": "0.47+0.53*R",
+      "sha256": "0f696ccc324a1adf7354b859004a3178c91f144a4fd4a7bada24c9addb702a11",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3892330,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "concrete_floor_01_roughness_curb.jpg",
+      "sources": [
+        "concrete_floor_01_roughness.jpg"
+      ],
+      "operation": "0.44+0.56*R",
+      "sha256": "fccdd22ae4fd20a56d27d0f0a3ff917a7727ebaea67af4b814b01e4980275d81",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2682990,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_plaster_albedo.jpg",
+      "sources": [
+        "grey_plaster_albedo.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "68e610d3a4ac87ec3b1c3ffb84d57d7c8de6559e3aa73dd5c00386a9f32ccb07",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2539970,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_plaster_normal.jpg",
+      "sources": [
+        "grey_plaster_normal.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "0ebe6e0a354cd4d824163a9eeb08149a26e0afce199132a8d1b5681ecea97cee",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2267594,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_plaster_roughness.jpg",
+      "sources": [
+        "grey_plaster_roughness.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "74a6901be4b3d1a54440acb1e6c0e26f81a000dc1b0d784e3ca8d8388b15fe14",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2174782,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_panel_albedo.jpg",
+      "sources": [
+        "grey_plaster_albedo.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "433d33ef4cf08ceb7892045e56c2da5879278bc09bcb5ee97df56cc8ae8867c3",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2516037,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_panel_normal.jpg",
+      "sources": [
+        "grey_plaster_normal.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "004230fabd31a66743ddcb5fa5212155343849ddd6028394cdd75447782520f8",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2241378,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_panel_roughness.jpg",
+      "sources": [
+        "grey_plaster_roughness.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "13240bad5b37fbebedbf80a274ddbe35b34dc393443fb809a5fe6d3f8be517a8",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 2147781,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_brick_albedo.jpg",
+      "sources": [
+        "brick_wall_001_albedo.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "5f3f216d2e02458bceddb77237ac7dafc3a405ff685dfaaae05767a54671cb54",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3083357,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_brick_normal.jpg",
+      "sources": [
+        "brick_wall_001_normal.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "2c999b374848f41a692f550db9ad4aba16afbce652d765a1f430eb4e67ef6b87",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 3617049,
+      "license": "CC0 source and original derived art"
+    },
+    {
+      "file": "facade_brick_roughness.jpg",
+      "sources": [
+        "brick_wall_001_roughness.jpg"
+      ],
+      "operation": "4K native substrate, original procedural 4K window linework",
+      "sha256": "bba03a82ce0fdced7a8c095f32c3b17da2be041bd1014eecbcb1f952fe8ee269",
+      "dimensions": [
+        4096,
+        4096
+      ],
+      "bytes": 1761530,
+      "license": "CC0 source and original derived art"
+    }
+  ]
+}

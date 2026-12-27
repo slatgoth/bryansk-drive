@@ -1,0 +1,9 @@
+{
+  "Plastic006_1K-JPG_NormalGL.jpg": {
+    "source": "https://ambientcg.com/get?file=Plastic006_4K-JPG.zip",
+    "member": "Plastic006_4K-JPG_NormalDX.jpg",
+    "source_sha256": "35385bfef0cdfb3a70cb91117358bf62d0481e03f7ab5972e6565ecd6cfe19ff",
+    "derivation": "Native 4K NormalDX converted to NormalGL by green channel inversion only; JPEG quality 95, no resize",
+    "sha256": "39fcaf05c106b12a284dce8db1e21a4d4591dcfb8c3e74f456ed819fedf65285"
+  }
+}

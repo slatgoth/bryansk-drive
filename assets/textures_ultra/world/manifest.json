@@ -1,0 +1,65 @@
+{
+  "tier": "8K",
+  "maps": [
+    {
+      "file": "clean_asphalt_albedo.jpg",
+      "dimensions": [
+        8192,
+        8192
+      ],
+      "bytes": 14320627,
+      "sha256": "020552a2535f2cb8ee48cb43b82213f2eba7f7e76f4a417526537c04db044d99",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_normal.jpg",
+      "dimensions": [
+        8192,
+        8192
+      ],
+      "bytes": 64811229,
+      "sha256": "e1769288918f3cba6ca65a8e72bb3a1481be9496335c0f610c41a35721124be0",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_roughness.jpg",
+      "dimensions": [
+        8192,
+        8192
+      ],
+      "bytes": 12248655,
+      "sha256": "3a70235badcfd6093b595274fef177ad1b8131e65ef9c76e7214ba274d7b8cab",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    },
+    {
+      "file": "clean_asphalt_roughness_dry.jpg",
+      "dimensions": [
+        8192,
+        8192
+      ],
+      "bytes": 8807442,
+      "sha256": "0a975e88f09fb1eb8f031883a370bc122373cdb89429bed261ad58034a0fc0a0",
+      "source": "original native procedural material, no upsampling or photographic scan",
+      "license": "original DriveLab project material"
+    }
+  ],
+  "derived": [
+    {
+      "file": "clean_asphalt_roughness_dry.jpg",
+      "sources": [
+        "clean_asphalt_roughness.jpg"
+      ],
+      "operation": "0.47+0.53*R",
+      "sha256": "f91600e29c80309fed4f4683dcd4f46d035c922642360f30dcbb3eadaee722c0",
+      "dimensions": [
+        8192,
+        8192
+      ],
+      "bytes": 13136466,
+      "license": "CC0 source and original derived art"
+    }
+  ]
+}

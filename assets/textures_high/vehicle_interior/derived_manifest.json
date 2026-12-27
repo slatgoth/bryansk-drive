@@ -1,0 +1,67 @@
+[
+  {
+    "output": "fabric_normalgl.jpg",
+    "native_color": "fabric_color.jpg",
+    "native_color_sha256": "af464dd54c85558f0e20f1b85665c691d3a829bfbb10be009b093654400b2697",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 8339758,
+    "output_sha256": "dd866ffa46896d6c90aa67c052416aa6e16f3d4ff6c36a6510e7ac645b8db692",
+    "transform": "estimated OpenGL +Y normal from native high-pass luminance gradients; calibrated against lower-tier normal variation",
+    "source_kind": "derived estimate, NOT official measured PBR map"
+  },
+  {
+    "output": "leather_normalgl.jpg",
+    "native_color": "leather_color.jpg",
+    "native_color_sha256": "de96a56aab89175ac615e9baea682c2bb090135e8d7b9a354c30e22e0c604545",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 6232947,
+    "output_sha256": "e01231490e003f135495ef038f14f08e441004c4177b2da46b9601cd6af037cc",
+    "transform": "estimated OpenGL +Y normal from native high-pass luminance gradients; calibrated against lower-tier normal variation",
+    "source_kind": "derived estimate, NOT official measured PBR map"
+  },
+  {
+    "output": "plastic_normalgl.jpg",
+    "native_color": "plastic_color.jpg",
+    "native_color_sha256": "7d7cd85fee2f6bec937cec9d14d32eaa2b0a6465ccd230ce00d8eb6deeaf77a7",
+    "dimensions": [
+      4096,
+      4096
+    ],
+    "output_bytes": 5665842,
+    "output_sha256": "e5d95dc4ef5a0c248e728bc53c139662cc703944cc89d0a6a75986a11a37b9d2",
+    "transform": "estimated OpenGL +Y normal from native high-pass luminance gradients; calibrated against lower-tier normal variation",
+    "source_kind": "derived estimate, NOT official measured PBR map"
+  },
+  {
+    "output": "headliner_roughness.jpg",
+    "native_color": "headliner_color.jpg",
+    "native_color_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6",
+    "dimensions": [
+      2896,
+      4096
+    ],
+    "output_bytes": 489225,
+    "output_sha256": "2ec28f7037cb1233f422b73941bd4239d479d502212a9683682d37fa747f67d4",
+    "transform": "estimated native-resolution roughness from color, lower-tier scalar stats",
+    "source_kind": "derived estimate, NOT official measured PBR map"
+  },
+  {
+    "output": "headliner_normalgl.jpg",
+    "native_color": "headliner_color.jpg",
+    "native_color_sha256": "38fb9bf9f8793069f4102f2831dbe4759bb2fcf4e06315df735e22b4e6b444e6",
+    "dimensions": [
+      2896,
+      4096
+    ],
+    "output_bytes": 5352942,
+    "output_sha256": "6fd07e868b3b6ac429a390de6eb69dacb1ec45d1b11c29bdf9f8f793f3fcc0ab",
+    "transform": "estimated OpenGL +Y normal from native high-pass luminance gradients; calibrated against lower-tier normal variation",
+    "source_kind": "derived estimate, NOT official measured PBR map"
+  }
+]

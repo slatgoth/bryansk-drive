@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Plastic012A_1K-JPG_Color.jpg",
+    "sha256": "fa98c4b805af9aa61756b1de98a1ebeadfc699f86a58857938d9867e06075f55",
+    "source_member": "Plastic012A_4K-JPG_Color.jpg",
+    "url": "https://ambientcg.com/get?file=Plastic012A_4K-JPG.zip",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "Metal050A_1K-JPG_Color.jpg",
+    "sha256": "890f5d68324127f005e84363e4af1f72cafbcd61857f2b568a20b47cf291919f",
+    "source_member": "Metal050A_4K-JPG_Color.jpg",
+    "url": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "Metal050A_1K-JPG_Metalness.jpg",
+    "sha256": "902bbea9c3b1444bd9cc5fb4ebf9f58cbd8eb19e336ffe4f53c2d85f5ca52de3",
+    "source_member": "Metal050A_4K-JPG_Metalness.jpg",
+    "url": "https://ambientcg.com/get?file=Metal050A_4K-JPG.zip",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "Plastic006_1K-JPG_Color.jpg",
+    "sha256": "9bf756ff011cb2c842cfbf4e158bdcd31b3e482e20828944b29143b5f0ce48ff",
+    "source_member": "Plastic006_4K-JPG_Color.jpg",
+    "url": "https://ambientcg.com/get?file=Plastic006_4K-JPG.zip",
+    "license": "CC0 1.0"
+  }
+]
